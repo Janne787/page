@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoGlow – mobile Fahrzeugpflege in Magdeburg und Umgebung. Innenraumreinigung, Polsterpflege und Fahrzeugaufbereitung.">
+  <meta name="theme-color" content="#090909">
+  <title>AutoGlow | Mobile Fahrzeugpflege in Magdeburg</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--gold:#d8ad4c;--gold2:#f3d58b;--text:#f6f3ed;--muted:#b9b5ad;--line:#34302a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #29251e;backdrop-filter:blur(12px)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:1.55rem;font-weight:900;letter-spacing:-1px}
+    .brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:25px;color:#ddd;font-size:.94rem}
+    .navlinks a:hover{color:var(--gold2)}
+    .btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a;font-weight:800;padding:13px 20px;border-radius:6px;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero{position:relative;overflow:hidden;padding:100px 0 90px;background:radial-gradient(ellipse at 80% 45%,#55401c55 0,transparent 42%),linear-gradient(120deg,#0b0b0b 30%,#17130d 100%)}
+    .hero:after{content:"";position:absolute;width:570px;height:570px;border:1px solid #d8ad4c30;border-radius:50%;right:-120px;top:-150px;box-shadow:0 0 0 35px #d8ad4c08,0 0 0 80px #d8ad4c06}
+    .hero-content{position:relative;z-index:1;max-width:720px}
+    .eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:700}
+    h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:.98;letter-spacing:-3px;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .lead{font-size:1.18rem;color:#d0cbc1;max-width:600px;margin:22px 0 30px}
+    .hero-note{color:var(--muted);font-size:.85rem;margin-top:20px;max-width:590px}
+    section{padding:78px 0}
+    .section-head{max-width:650px;margin-bottom:35px}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:10px 0 14px;letter-spacing:-1px}
+    .sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#191919,#101010);border:1px solid var(--line);border-radius:12px;padding:25px}
+    .icon{font-size:1.8rem}
+    .card h3{margin:12px 0 8px;font-size:1.2rem}
+    .card p{margin:0;color:var(--muted);font-size:.95rem}
+    .darkband{background:#111;border-top:1px solid #28231b;border-bottom:1px solid #28231b}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+    .step{padding:22px;border-left:2px solid var(--gold);background:#171717}
+    .step b{color:var(--gold2);font-size:1.05rem}
+    .price-note{font-size:.88rem;color:var(--muted);margin-top:20px}
+    .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .contactbox{background:linear-gradient(145deg,#211b10,#121212);border:1px solid #5a4727;border-radius:14px;padding:28px}
+    .contactbox p{color:#d2c9b8}
+    .contactbox .btn{margin-top:10px}
+    .notice{font-size:.82rem;color:#a9a49a;border-top:1px solid #302b22;padding-top:16px;margin-top:20px}
+    footer{border-top:1px solid #29251e;padding:28px 0;color:#a9a49a;font-size:.85rem}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding:76px 0}.grid,.steps,.contact{grid-template-columns:1fr}section{padding:60px 0}h1{letter-spacing:-2px}.hero:after{right:-350px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#start" aria-label="AutoGlow Startseite">Auto<span>Glow</span></a>
+    <div class="navlinks">
+      <a href="#leistungen">Leistungen</a><a href="#ablauf">So funktioniert's</a><a href="#kontakt">Kontakt</a>
+    </div>
+    <a class="btn" href="#kontakt">Anfrage stellen</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="start">
+    <div class="wrap hero-content">
+      <div class="eyebrow">Mobile Fahrzeugpflege · Magdeburg</div>
+      <h1>Dein Auto.<br><span>Unser Anspruch.</span></h1>
+      <p class="lead">Sorgfältige Fahrzeugpflege mit Liebe zum Detail – persönlich, zuverlässig und bequem nach Terminvereinbarung.</p>
+      <a class="btn" href="#kontakt">Jetzt unverbindlich anfragen&nbsp; →</a>
+      <p class="hero-note">Wir starten mit Innenraumreinigung und Fahrzeugpflege. Außenreinigungen erfolgen ausschließlich an dafür zugelassenen Waschplätzen.</p>
+    </div>
+  </section>
+
+  <section id="leistungen">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Was wir machen</div>
+        <h2>Pflege, die man sieht.</h2>
+        <p class="sub">Wähle die passende Pflege für dein Fahrzeug. Den genauen Umfang stimmen wir vorab gemeinsam ab.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="icon">✦</div><h3>Innenraumreinigung</h3><p>Saugen, Oberflächen und Ablagen reinigen sowie Scheiben innen streifenfrei pflegen.</p></article>
+        <article class="card"><div class="icon">▤</div><h3>Polster & Textilien</h3><p>Gründliche Pflege von Sitzen und textilen Flächen – abhängig von Material und Verschmutzung.</p></article>
+        <article class="card"><div class="icon">◈</div><h3>Fahrzeugpflege</h3><p>Sorgfältige Pflege ausgewählter Fahrzeugbereiche und Beratung zum passenden Pflegeumfang.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="darkband" id="ablauf">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Einfach & transparent</div>
+        <h2>In drei Schritten zum gepflegten Auto.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01 · Anfrage</b><p class="sub">Schick uns Fahrzeugtyp, gewünschten Service und deinen Standort.</p></div>
+        <div class="step"><b>02 · Abstimmung</b><p class="sub">Wir klären Aufwand, Preis, Termin und einen geeigneten Ort für die Arbeit.</p></div>
+        <div class="step"><b>03 · Fahrzeugpflege</b><p class="sub">Wir gehen sorgfältig vor und besprechen das Ergebnis gemeinsam mit dir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <div class="wrap contact">
+      <div>
+        <div class="eyebrow">AutoGlow · Magdeburg & Umgebung</div>
+        <h2>Bereit für neuen Glanz?</h2>
+        <p class="sub">Schreib uns für eine unverbindliche Anfrage. Wir melden uns, sobald wir den Umfang und einen möglichen Termin geprüft haben.</p>
+      </div>
+      <div class="contactbox">
+        <h3>Kontakt</h3>
+        <p><strong>E-Mail:</strong> DEINE-EMAIL@BEISPIEL.DE</p>
+        <p><strong>Telefon / WhatsApp:</strong> DEINE-TELEFONNUMMER</p>
+        <a class="btn" href="mailto:DEINE-EMAIL@BEISPIEL.DE?subject=Anfrage%20an%20AutoGlow">E-Mail schreiben</a>
+        <div class="notice">Bitte ersetzt vor Veröffentlichung die Platzhalter durch eure echten Kontaktdaten. Veröffentlicht keine privaten Adressen oder persönlichen Daten.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="year"></span> AutoGlow · Magdeburg</div>
+    <div>Impressum & Datenschutz vor Veröffentlichung ergänzen.</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
